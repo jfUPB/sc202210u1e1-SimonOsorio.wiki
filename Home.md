@@ -1,31 +1,34 @@
 Welcome to the sc202210u1e1-SimonOsorio wiki!
 
-Color color = "";
+PrintScreen(){
 
-Tecla teclaPresionada = "";
+	Color color = "";
 
-int totalPixeles = 8192;
+	Tecla teclaPresionada = "";
 
-Color[] pixeles = new Color[totalPixeles];
+	int totalPixeles = 8192;
 
+	Color[] pixeles = new Color[totalPixeles];
 
-while(true){
 
 	while(true){
 
-		if(teclaPresionada = "F"){
-			color = "FillColor"; //FillColor es negro
-			break;
-		}
-		if(teclaPresionada = "C"){
-			color = "ClearColor"; //ClearColor es blanco
-			break;
-		}
+		while(true){
 
-	}
+			if(teclaPresionada = "F"){
+				color = "FillColor"; //FillColor es negro
+				break;
+			}
+			if(teclaPresionada = "C"){
+				color = "ClearColor"; //ClearColor es blanco
+				break;
+			}
+
+		}
 	
-	for(int i = 0, i <= totalPixeles, i++){
-		pixeles[i] = color		
-	}
+		for(int i = 0, i <= totalPixeles, i++){
+			pixeles[i] = color;		
+		}
 
+	}
 }
