@@ -32,3 +32,6 @@ PrintScreen(){
 
 	}
 }
+
+Comparación entre High Level y Low Level:
+![](https://ibb.co/hL8DVBG)
