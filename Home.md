@@ -1,6 +1,4 @@
-Welcome to the sc202210u1e1-SimonOsorio wiki!
-
-PrintScreen(){
+HighLevel(){
 
 	Color color = "";
 
@@ -34,4 +32,5 @@ PrintScreen(){
 }
 
 Comparación entre High Level y Low Level:
-![](https://ibb.co/hL8DVBG)
+
+![Comparacion High Level y  Low Level](https://github.com/jfUPB/sc202210u1e1-SimonOsorio/blob/master/image.png)
